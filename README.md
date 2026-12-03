@@ -63,6 +63,7 @@ Structured data of the list (kept in sync) is in [structured.yaml](structured.ya
 * `curl ifconfig.es`
 * `curl ipaddress.sh`
 * `curl 2ip.ru`
+* `curl https://ipcheckhq.com/ip`
 
 ### DNS
 
