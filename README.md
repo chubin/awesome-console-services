@@ -152,6 +152,7 @@ Structured data of the list (kept in sync) is in [structured.yaml](structured.ya
 
 * `curl ping.gl`
 * `curl https://status.plaintext.sh/t` - Check status pages of common services
+* [Cloudflare Network Status MCP](https://www.mcpstamp.com/free-servers/cloudflare-network-status-mcp/) - Remote MCP endpoint for checking live Cloudflare edge incidents and regional maintenance
 
 ## Weather
 
