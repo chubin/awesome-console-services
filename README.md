@@ -249,6 +249,7 @@ Structured data of the list (kept in sync) is in [structured.yaml](structured.ya
 * `telnet 1984.ws 23` — BBS (BBS list [here](https://www.telnetbbsguide.com/bbs/))
 * `ssh vtm@netxs.online` - demo the "Monotty" text-based desktop environment ([source](https://github.com/netxs-group/VTM))
 * `curl gif.xyzzy.run` — search and display gifs in your terminal
+* `curl https://agentvalley.dev/hunt` — treasure hunt played in raw HTTP (BREW and 418, Range requests, ETags), made for AI agents but playable with curl
 * `curl -sL https://raw.githubusercontent.com/gsobell/duckpond/home/duckpond.sh | bash` - watch a duck swim across your terminal
 * `cat mario.nes | nc play-nes.org 4444` - emulate roms over netcat (requires you to pass a local rom file) ([source](https://github.com/henrikpersson/potatis))
 * `finger @happynetbox.com` - take part in an experimental internet social experience
