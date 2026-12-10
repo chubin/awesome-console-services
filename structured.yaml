@@ -143,6 +143,8 @@ by_category:
       node-web-console.glitch.me:
         tags: [curl,emoji,race]
         repository: https://github.com/fourtonfish/node-web-console
+      agentvalley.dev:
+        tags: [curl,game]
   - networking:
       speedtest.py:
         tags: [script]

@@ -252,6 +252,7 @@ Structured data of the list (kept in sync) is in [structured.yaml](structured.ya
 * `curl -sL https://raw.githubusercontent.com/gsobell/duckpond/home/duckpond.sh | bash` - watch a duck swim across your terminal
 * `cat mario.nes | nc play-nes.org 4444` - emulate roms over netcat (requires you to pass a local rom file) ([source](https://github.com/henrikpersson/potatis))
 * `finger @happynetbox.com` - take part in an experimental internet social experience
+* `curl https://agentvalley.dev/hunt` - treasure hunt played in raw HTTP (content negotiation, a BREW/418 teahouse, Range, ETag); made for AI agents, curl is enough
 
 Telnet/SSH-based games:
 
